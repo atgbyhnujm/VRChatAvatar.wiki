@@ -1,5 +1,5 @@
 # **Project Informations**
-## VRChat
+## Base
 <details>
 <summary><h3>VRChat Creator Companion Version: </h3><code>v2.1.0</code></summary>
 <img src="https://user-images.githubusercontent.com/20397838/232273693-a4824055-54ff-464c-bc04-39cbc7841ab0.png" alt="VRChat Creator Companion App Version">
