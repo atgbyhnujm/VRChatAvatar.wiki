@@ -31,6 +31,9 @@
 
 <h3>Unity Chan Toon Shader: <code>v2.0.9</code></h3>
 
+## Custom
+<h3>[Character] Maya: <code>v1.02.2</code></h3>
+
 
 
 <!--
