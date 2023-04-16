@@ -30,6 +30,10 @@
 <summary><h3>lilToon: </h3><code>v1.3.7</code></summary>
 </details>
 
+<details>
+<summary><h3>lilToon: </h3><code>v7.3.50 & v8.0.426</code></summary>
+</details>
+
 
 
 <!--
