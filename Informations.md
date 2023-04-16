@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><h3>lilToon: </h3><code>v7.3.50 & v8.0.426</code></summary>
+<summary><h3>Unity Chan Toon Shader: </h3><code>v2.0.9</code></summary>
 </details>
 
 
