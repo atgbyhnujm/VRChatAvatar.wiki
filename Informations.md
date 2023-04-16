@@ -1,22 +1,22 @@
 # **Project Informations**
 <details>
 <summary><h3>VRChat Creator Companion Version: </h3><code>v2.1.0</code></summary>
-<img src="https://user-images.githubusercontent.com/20397838/232273693-a4824055-54ff-464c-bc04-39cbc7841ab0.png" alt="Version">
+<img src="https://user-images.githubusercontent.com/20397838/232273693-a4824055-54ff-464c-bc04-39cbc7841ab0.png" alt="VRChat Creator Companion App Version">
 </details>
 
 <details>
 <summary><h3>VRChat Resolver Tool Version: </h3><code>v0.1.18</code></summary>
-<img src="https://user-images.githubusercontent.com/20397838/232273794-a7090c75-cc93-4bc1-91d3-75f055fadeca.png" alt="Version">
+<img src="https://user-images.githubusercontent.com/20397838/232273794-a7090c75-cc93-4bc1-91d3-75f055fadeca.png" alt="VRChat Resolver Tool Version">
 </details>
 
 <details>
 <summary><h3>VRChat SDK - Base Version: </h3><code>v3.1.13</code></summary>
-<img src="https://user-images.githubusercontent.com/20397838/232274408-6ca2b1a2-6bf3-4c1a-986c-4e2453867719.png" alt="Version">
+<img src="https://user-images.githubusercontent.com/20397838/232274408-6ca2b1a2-6bf3-4c1a-986c-4e2453867719.png" alt="VRChat SDK Version">
 </details>
 
 <details>
 <summary><h3>VRChat SDK - Avatars Version: </h3><code>v3.1.13</code></summary>
-<img src="https://user-images.githubusercontent.com/20397838/232274396-480c0460-3ad8-4b4f-9f82-f6e9e856c632.png" alt="Version">
+<img src="https://user-images.githubusercontent.com/20397838/232274396-480c0460-3ad8-4b4f-9f82-f6e9e856c632.png" alt="VRChat Avatar SDK Version">
 </details>
 
 <details>
