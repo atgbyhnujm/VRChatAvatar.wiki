@@ -26,13 +26,10 @@
 </details>
 
 ## Third-Party
-<details>
-<summary><h3>lilToon: </h3><code>v1.3.7</code></summary>
-</details>
+<h3>lilToon: <code>v1.3.7</code></h3>
 
-<details>
-<summary><h3>Unity Chan Toon Shader: </h3><code>v2.0.9</code></summary>
-</details>
+
+<h3>Unity Chan Toon Shader: <code>v2.0.9</code></h3>
 
 
 
